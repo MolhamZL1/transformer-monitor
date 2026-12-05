@@ -92,7 +92,7 @@ flowchart LR
 | INA219                               | Current and voltage sensing                              | I2C (D1 / D2)   | 🔜 planned   |
 
 <p align="center">
-  <img src="docs/images/circuit-diagram.png" width="760" alt="Circuit schematic">
+  <img src="docs/images/circuit-diagram.jpeg" width="760" alt="Circuit schematic">
 </p>
 
 ## The demo prototype
